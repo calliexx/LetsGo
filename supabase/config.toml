@@ -1,0 +1,19 @@
+project_id = "letsgo"
+
+[api]
+enabled = true
+port = 54321
+schemas = ["public", "graphql_public"]
+
+[db]
+port = 54322
+major_version = 17
+
+[auth]
+enabled = true
+site_url = "http://localhost:3000"
+enable_anonymous_sign_ins = true
+
+[functions.import-place]
+# The function validates the Supabase access token with Auth before using the quota RPC.
+verify_jwt = false
